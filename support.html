@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — AegisVault</title>
+  <meta name="description" content="Help, FAQ and contact for AegisVault: PINs, recovery phrase, backups, purchases and more.">
+  <meta name="theme-color" content="#0a0e13">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="30" height="30">AegisVault</a>
+    <nav>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Support</h1>
+  <p class="lead muted">Need help? Start with the answers below, or email <a href="mailto:admin.bircle@icloud.com?subject=AegisVault%20support">admin.bircle@icloud.com</a>. Please include your iOS version and app version (Security → About). Never send your PIN or recovery phrase — we will never ask for them.</p>
+
+  <div class="callout">Because AegisVault is zero-knowledge, we cannot see your files or reset your vault. This is what keeps your data private.</div>
+
+  <h2>Getting started</h2>
+  <details><summary>How do I add files to the vault?</summary>
+    <p>On the Vault tab tap <strong>+</strong> and choose Scan Document, Import Photos, Import Files or Secure Note. You can also use the iOS Share sheet: choose <strong>Add to AegisVault</strong>. Shared items are encrypted immediately and finish importing the next time you unlock the app.</p></details>
+  <details><summary>How does offline AI search work?</summary>
+    <p>When you add an image, scan or PDF, the app reads its text on your device (OCR) and builds a private, encrypted index. On the Search tab, ask in natural language — for example “passport expiry” or “2025 tax receipt”. Matching text is highlighted in the viewer. It works in Airplane Mode and nothing leaves your device. Offline AI search is part of Pro.</p></details>
+  <details><summary>Why are my photos’ location and camera details gone?</summary>
+    <p>On import, AegisVault strips GPS coordinates, device serial numbers and camera metadata. In Security → Metadata you can choose to keep the capture timestamp.</p></details>
+
+  <h2>PIN, recovery phrase and backups</h2>
+  <details><summary>I forgot my PIN</summary>
+    <p>On the lock screen tap <strong>Forgot PIN?</strong> and enter your 12-word recovery phrase to set a new PIN. If Stealth Mode is on, the link is hidden: <strong>press and hold the empty area at the top of the lock screen for two seconds</strong> to open it.</p></details>
+  <details><summary>I lost my recovery phrase</summary>
+    <p>While you can still unlock the vault, export an encrypted backup (Security → Backup &amp; Sync) so you have a copy. The recovery phrase itself cannot be regenerated or retrieved; if both your PIN and phrase are lost, the data cannot be recovered.</p></details>
+  <details><summary>How do I move to a new iPhone?</summary>
+    <p>On the old phone: Security → <strong>Export Encrypted Backup</strong> and save the <code>.aegisvault</code> file (for example to iCloud Drive or AirDrop it). On the new phone: install AegisVault, tap <strong>Restore from Backup</strong> on the first screen, choose the file, enter your 12-word phrase and set a new PIN.</p></details>
+  <details><summary>What is the Decoy Vault?</summary>
+    <p>With Pro you can set a second PIN. Entering it opens a separate vault with harmless sample files, with no sign that your real vault exists. The Decoy PIN must differ from your Master PIN.</p></details>
+  <details><summary>The app locked me out for a while</summary>
+    <p>After 5 wrong PINs the app enforces increasing waiting times (30 seconds up to 1 hour) to protect against guessing. The countdown is shown on the lock screen.</p></details>
+
+  <h2>Purchases</h2>
+  <details><summary>How do I restore my purchase?</summary>
+    <p>Open Security → Pro Membership → <strong>Restore Purchases</strong> (or use the button on the upgrade screen) while signed in with the Apple Account used to buy.</p></details>
+  <details><summary>How do I cancel the Annual plan?</summary>
+    <p>iOS Settings → your name → Subscriptions → AegisVault → Cancel. Cancel at least 24 hours before renewal. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+  <details><summary>What happens if my Annual plan ends?</summary>
+    <p>Your files remain safe and viewable. Pro-only features (adding beyond 15 items, AI search, Decoy PIN, sync) pause until you subscribe again.</p></details>
+
+  <h2>iCloud sync</h2>
+  <details><summary>How is iCloud sync private?</summary>
+    <p>Files are encrypted on your device before upload to your private iCloud database. The keys never leave your devices, so neither Apple nor we can read them. To use it on a new device, restore with your backup and recovery phrase first.</p></details>
+  <details><summary>Sync says iCloud is unavailable</summary>
+    <p>Make sure you are signed in to iCloud (iOS Settings → your name) and that iCloud Drive is enabled. Sync is available in App Store and TestFlight builds.</p></details>
+
+  <h2>Contact</h2>
+  <p><a class="button" href="mailto:admin.bircle@icloud.com?subject=AegisVault%20support">Email support</a></p>
+  <p class="muted">We aim to reply within 2 business days.</p>
+</main>
+
+<footer>
+  <div class="bar">
+    <div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+    <div>© 2026 Bircle Developers</div>
+  </div>
+</footer>
+</body>
+</html>
